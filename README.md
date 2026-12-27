@@ -1,91 +1,73 @@
-# Hey, I'm Amine 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.png">
+  <img alt="Amine Taji — Full-stack software and applied AI, Rabat, Morocco" src="assets/header-light.png" width="100%">
+</picture>
 
-### Full Stack Developer | Problem Solver | Builder
+# Full-Stack Developer | AI & Intelligent Business Software
 
-**PHP · Laravel · React · TypeScript · Python**
+I build software around real operational problems: business workflows, document processing, dashboards and data-driven applications. My professional background is in full-stack development; I am currently pursuing an engineering degree in AI and Machine Learning.
 
-I love creating things and figuring out how to solve problems.
+**Based in Morocco · Open to full-stack, backend and AI-enabled software opportunities**
 
-Sometimes that means building an application that makes a complicated process easier. Other times, it means experimenting with AI, automating something repetitive, or turning a game idea into something people can play.
+[LinkedIn](https://www.linkedin.com/in/aminetaji/) · [Email](mailto:aminetaji56@gmail.com) · [Final Signal Studio](https://finalsignalstudio.com)
 
-What I enjoy most is the process: understanding the challenge, trying ideas, building a solution, and improving it until it feels right.
+## Selected work
 
-I'm a developer based in Morocco, with professional experience building web applications and a growing focus on AI and Machine Learning.
+### 01 · AutoFacture AI — Invoice processing & review
+<a href="https://github.com/AmineTaji56/autofacture-showcase"><img src="assets/autofacture.jpg" alt="AutoFacture real interface: original sample invoice alongside editable review fields" width="540"></a>
 
-## What I Build
+An invoice workspace that brings document uploads, extracted fields, corrections and review status together. The workflow keeps people in control of the final verification.
 
-**Web applications**
+**Laravel · React · Inertia.js · PostgreSQL · Python · FastAPI · OCR**
 
-I design and develop applications with frontend interfaces, backend logic, databases, and workflows that address real needs.
+[View visual case study and architecture](https://github.com/AmineTaji56/autofacture-showcase)
 
-**Automation and AI tools**
+### 02 · TrafficVision — Computer vision for traffic analysis
+<a href="https://github.com/AmineTaji56/TrafficVision"><img src="assets/trafficvision.jpg" alt="TrafficVision desktop application showing detected vehicles, tracked trajectories and directional counts" width="540"></a>
 
-I enjoy finding repetitive or complicated tasks and exploring how software can make them simpler, faster, and more reliable.
+A Windows desktop application that detects, tracks and counts vehicles in recorded road footage. Uses a custom CNN trained from scratch, plus tracking and line-crossing logic to export annotated video and crossing logs.
 
-**Creative projects**
+**Python · PyTorch · OpenCV · Tkinter · UA-DETRAC**
 
-I also build games and interactive experiences. They push me to think differently about design, usability, and how people interact with technology.
+[Explore the application, training code and validation notes](https://github.com/AmineTaji56/TrafficVision)
 
-## Technologies I Work With
+### 03 · ChantiTrack — Construction operations
+A professional internal business application supporting construction-site workflows, purchasing and document tracking. My work spans application logic, role-based functionality, database structures and dashboards.
 
-**Frontend:** React, TypeScript, JavaScript, HTML, CSS, Material UI
+**Laravel · React · Inertia.js · PostgreSQL**
 
-**Backend:** PHP, Laravel, Python, FastAPI, REST APIs
+*Professional project. Source code and internal data are not public.*
 
-**Databases:** PostgreSQL, MySQL, SQL Server
+### 04 · Sentiment Analysis Pipeline — Applied NLP
+A text-classification project with shared preprocessing, TF-IDF, model comparison and a Streamlit interface for review analysis.
 
-**Tools:** Git, GitHub, Docker, Postman
+**Python · scikit-learn · NLP · Streamlit**
 
-I like learning new technologies, but I care more about choosing the right approach for the problem than using a particular framework.
+[Read the code and pipeline documentation](https://github.com/AmineTaji56/sentiment-analysis-pipeline)
 
-## Projects
+### More experiments
+[Students' AI Usage and Academic Performance](https://github.com/AmineTaji56/Students_AI_Usage_Academic_Performance) — Academic data exploration and machine learning.
 
-### 🏗️ ChantiTrack
+## Engineering toolkit
 
-**Construction operations and materials management**
+| Area | Technologies |
+| :--- | :--- |
+| Full-stack | PHP, Laravel, React, Inertia.js, JavaScript, TypeScript |
+| Backend & data | Python, FastAPI, REST APIs, PostgreSQL, MySQL, SQL Server |
+| Applied AI | PyTorch, scikit-learn, OpenCV, OCR, NLP |
+| Development | Git, Docker, Postman |
 
-A web application built around the needs of construction teams, with features for tracking sites, materials, stock movements, and operational information.
+## Beyond business software
 
-The project involved designing application workflows, interfaces, role based functionality, dashboards, and database structures.
+Through [Final Signal Studio](https://finalsignalstudio.com), I develop games and interactive experiences. It gives me another space to explore software systems, technical design and player-facing interfaces.
 
-*This is a professional project. Its source code is not publicly available.*
+- **MindCage** — psychological horror in Unreal Engine.
+- **Project VITA** — a narrative puzzle game built for a game jam. [Play the prototype](https://finalsignalstudio.itch.io/project-vita).
+- **MHNI** — an Unreal Engine editor plugin that converts a CMC-based Game Animation Sample character into a playable MetaHuman Blueprint.
 
-### 📄 AutoFacture AI
+## Let's connect
 
-**Intelligent invoice processing**
+I'm interested in building reliable, useful applications and developing practical AI solutions.
 
-An application exploring how OCR and automation can simplify invoice processing, data extraction, verification, and anomaly tracking.
-
-Built with Laravel and FastAPI, with document processing handled in Python. Project tests achieved over 90% accuracy in document data extraction.
-
-*Project documentation and a public demonstration can be added when available.*
-
-### 🧠 [Sentiment Analysis Pipeline](https://github.com/AmineTaji56/sentiment-analysis-pipeline)
-
-A natural language processing project exploring text classification with Python, scikit learn, and Streamlit.
-
-### 📊 [Students' AI Usage and Academic Performance](https://github.com/AmineTaji56/Students_AI_Usage_Academic_Performance)
-
-A data analysis and machine learning project exploring how students use AI tools and how that relates to academic performance.
-
-## A Little Beyond Code
-
-I enjoy developing games and experimenting with interactive ideas through projects such as **Mindcage**, **Cart Jam**, and **Tidy Little Things**.
-
-Game development gives me another way to practice problem solving, design systems, iterate on feedback, and create experiences that people can enjoy.
-
-## How I Think About Building
-
-**Understand the problem.** Good solutions start with asking the right questions.
-
-**Make something useful.** I prefer a working prototype over an idea that never leaves the notebook.
-
-**Keep improving.** Testing, feedback, and iteration are part of the fun.
-
-**Stay curious.** Every project is a chance to learn something new.
-
-## Let's Connect
-
-I'm interested in full stack development, backend engineering, useful software products, and creative technical challenges.
-
-**[LinkedIn](https://www.linkedin.com/in/aminetaji/)** · **[GitHub](https://github.com/AmineTaji56)** · **[Email](mailto:aminetaji56@gmail.com)**
+[LinkedIn](https://www.linkedin.com/in/aminetaji/) · [Email me](mailto:aminetaji56@gmail.com)
